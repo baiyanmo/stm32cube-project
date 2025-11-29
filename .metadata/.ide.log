@@ -1,0 +1,27 @@
+2025-11-19 00:40:07,450 [INFO] Activator:176 - 
+
+
+2025-11-19 00:40:07,463 [INFO] Activator:177 - !SESSION log4j initialized
+2025-11-19 00:40:12,070 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-11-19 00:40:14,317 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:40:14,330 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:40:14,352 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:44:41,474 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:44:41,499 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:44:41,522 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:44:56,145 [INFO] Activator:176 - 
+
+
+2025-11-19 00:44:56,178 [INFO] Activator:177 - !SESSION log4j initialized
+2025-11-19 00:45:00,579 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-11-19 00:45:02,794 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:45:02,819 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:45:02,822 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:53:36,648 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:53:36,666 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 00:53:36,696 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2025-11-19 14:26:42,357 [INFO] Activator:176 - 
+
+
+2025-11-19 14:26:42,362 [INFO] Activator:177 - !SESSION log4j initialized
+2025-11-19 14:26:45,621 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
